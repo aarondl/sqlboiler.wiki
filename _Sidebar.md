@@ -1,6 +1,8 @@
 **Examples**
 * [[Binary Commands]]
 * [[Configuration]]
+* [[Generation]]
+* [[Testing]]
 * [[Struct Types]]
 * [[Hooks]]
 * [[Insert]]
