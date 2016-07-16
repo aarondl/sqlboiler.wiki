@@ -11,5 +11,4 @@
 * [[One to One]]
 * [[One to Many]]
 * [[Many to Many]]
-
 * [[Complete Hello World Example]]
